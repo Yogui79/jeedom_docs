@@ -2,6 +2,23 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 
+## 28 décembre 2026
+
+- **Action nécessaire pour le surf** : choisir une localisation puis sauvegarder chaque équipement existant
+- Vigilance, pluie à 1h, recherche de ville, plages et surf fonctionnent de nouveau, avec les nouvelles adresses de Météo-France. Cet accès n'est pas officiel et peut changer : pour une vigilance plus fiable, utiliser le plugin Météo France, qui passe par l'API officielle
+- Surf : `minimum` contient la hauteur significative des vagues, `maximum` la hauteur maximale et `compassDirection` un angle en degrés
+- Pollens : la source pollens.fr a fermé et n'a pas de remplaçante chez Météo-France, les niveaux passent à « inconnu »
+- Vigilance : la Corse est reconnue avec la localisation Jeedom, et un département absent ou hors métropole n'affiche plus « vert »
+- Alertes globales : une panne du flux ne bloque plus les autres mises à jour
+- Qualité de l'air : la connexion est chiffrée, la clé n'est plus écrite dans les logs et une mesure absente n'est plus enregistrée à 0
+- Marées : appels plus fiables et délai entre deux requêtes ramené de 15 à 3 minutes (merci jpty)
+- Une erreur sur un équipement n'arrête plus la mise à jour des autres
+- Compatibilité PHP 8
+
+## 03 février 2025
+
+- Crues : passage à la version 2 de hubeau.eaufrance.fr (merci jpty)
+
 ## 09 octobre 2024
 - crues
     - Retour au site www.vigicrues.gouv.fr puis à hubeau.eaufrance.fr si vigicrues n'a pas répondu.

@@ -2,6 +2,11 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 
+## 28 décembre 2026
+
+- Une fréquence non renseignée donnait une planification invalide : elle est de 5 minutes par défaut
+- Retrait du code lié à l'ancien plugin geoloc
+
 ## 12 octobre 2024
 Corrections pour PHP8 Fatal error Uncaught TypeError: Unsupported operand types: string / int
 
