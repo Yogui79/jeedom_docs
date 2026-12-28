@@ -25,6 +25,7 @@ Les paramètres disponibles sont :
  * Méthode de calul d'angle
  * Matthab
  * Heure d'été
+ * Ajustement UOIF : `1` pour avancer Fajr de 5 minutes et retarder Maghrib et Isha de 5 minutes, toute autre valeur pour garder les horaires calculés
 
 ## FAQ
 

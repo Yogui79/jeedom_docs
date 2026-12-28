@@ -1,23 +1,23 @@
 #### Présentation
 
-Ce plugin permet d'obtenir des informations sur les vagues depuis http://magicseaweed.com/
+Ce plugin permet d'obtenir des informations sur les vagues depuis Météo-France
 
 #### Configuration du type
 
-Il faut renseigner le spot voulu dans le champ de configuration (exemple : http://magicseaweed.com/Anse*de*Pen*hat*Surf*Report/1521/ c'est 1521)
+Il faut choisir la localisation à utiliser (Jeedom ou un équipement geotrav), puis sauvegarder
 
-Il faut aussi saisir la clef API
+Les données sont celles du point du littoral le plus proche. À l'intérieur des terres, ce point peut être très éloigné
 
 #### Informations disponibles
 
 Ce plugin permet d'obtenir des informations sur les vagues :
 
-* hauteur minimum
+* hauteur significative des vagues (commande minimum)
 
-* hauteur maximum
+* hauteur maximale des vagues (commande maximum)
 
-* hauteur en provenance
+* hauteur de la houle principale
 
-* fréquence
+* période de la houle principale
 
-* direction
+* direction de la houle principale, en degrés

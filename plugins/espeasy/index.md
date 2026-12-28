@@ -22,6 +22,12 @@ Après installation et activation du plugin, l'installation des dépendances se 
 
 Le démon lancé, la page du plugin indique les 3 informations à renseigner dans vos modules ESPeasy, il n’y a pas de configuration à faire pour les capteurs.
 
+### Adresse d'écoute du démon
+
+Par défaut (« Automatique »), le démon écoute sur l'adresse interne de Jeedom. Si la machine a plusieurs interfaces réseau, on peut choisir une autre adresse, ou « Toutes les interfaces ».
+
+Il faut relancer le démon après un changement.
+
 ## Configuration des modules
 
 **Il faut éditer la page controllers**
@@ -31,6 +37,26 @@ Rendez vous sur la page de configuration de l'ESPeasy et dans l'onglet controlle
 **Editer les valeurs avec celles fournies par le plugin**
 
 Il est nécessaire également que les capteurs aient un device renseigné, même si pour Jeedom il ne sert à rien, donc si rien ne remonte, n’oubliez pas de le saisir dans l’onglet "device"
+
+Le « Publish template » à saisir est :
+
+`device=%sysname%&taskid=%id%&cmd=%valname%&value=%value%&unitIp=%ip%`
+
+Les ESP sont reconnus par leur adresse IP : il faut donc une adresse fixe ou réservée pour chacun.
+
+## Jeedom dans Docker en mode bridge
+
+* choisir « Toutes les interfaces » dans la configuration du plugin et publier le port 8121 du conteneur
+
+* vérifier que le « Publish template » de chaque ESP contient bien `&unitIp=%ip%`, sinon tous les ESP sont vus avec la même adresse
+
+* si un équipement a déjà été créé avec l'adresse de Docker, la remplacer par celle de l'ESP, puis lancer une inclusion pour les autres
+
+## Commandes action
+
+La requête est la commande envoyée à l'ESP, par exemple `gpio,12,1`.
+
+On peut y insérer la valeur d'une commande Jeedom avec le bouton à droite du champ, par exemple `oledframedcmd,2,#[Salon][Sonde][Température]#`.
 
 # FAQ
 
@@ -46,7 +72,7 @@ Comment se créer mes équipements?
 
 Vos ESPeasy ne remontent pas dans le plugin
 
-> Vérifier que la configuration réseau interne de votre Jeedom est bien configurée avec une adresse IP et non DNS.
+> Vérifier que la configuration réseau interne de votre Jeedom est bien configurée avec une adresse IP et non DNS. L'adresse saisie dans l'ESP doit être celle affichée dans la configuration du plugin.
 
 ## Changelog
 

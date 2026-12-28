@@ -2,6 +2,11 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 
+## Décembre 2026
+
+- Les départements d'outre-mer ne provoquent plus d'erreur, et un département inconnu est signalé dans le log
+- Calcul des saisons compatible avec les versions récentes de PHP
+
 ## Juillet 2026
 Mise à jour des calendriers scolaire, 2026-2027 pour les zones France : A,B et C
 

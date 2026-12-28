@@ -2,6 +2,17 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 
+## Décembre 2026
+
+- Un routeur injoignable ou une authentification refusée ne provoque plus d'erreur à chaque minute en PHP 8
+- Correction du premier calcul de débit
+- Les commandes envoyées sont écrites en debug et non plus en erreur
+- Les messages d'erreur s'affichent de nouveau dans l'interface avec Jeedom 4.4 et suivants
+
+## Janvier 2026
+
+- Le port SSH du routeur est configurable, 22 par défaut (merci Bbillyben)
+
 ## Version septembre 2022
 
 Ajout de commande pour savoir si un update de firmware est disponible

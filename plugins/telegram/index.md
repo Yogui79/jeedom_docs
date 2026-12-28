@@ -34,11 +34,13 @@ Vous pouvez également préciser un emplacement pour stocker les fichiers envoy�
 
 * vidéo : $username.mp4
 
-* photo : $username.png
+* photo : $username.jpg
 
 * document : nom du fichier envoyé
 
 Par la suite, les utilisateurs entrant en communication avec le bot créeront automatiquement une entrée sur l'équipement pour envoyer des messages si l'option est activée.
+
+Un contact doit envoyer un premier message texte pour être déclaré. Les fichiers envoyés par un contact inconnu sont ignorés.
 
 Pareil pour les groupes et le 'ask' marche sur les groupes (il ne marche pas pour le destinataire "Tous")
 

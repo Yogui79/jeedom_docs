@@ -1,6 +1,6 @@
 #### Présentation
 
-Ce type permet d'obtenir les niveaux de pollens depuis http://www.pollens.fr/docs/vigilance.html
+**La source pollens.fr a fermé et Météo-France ne diffuse pas de données polliniques : ce type n'est plus mis à jour.** Les équipements existants restent affichés, avec des niveaux inconnus.
 
 #### Configuration du type
 
@@ -15,7 +15,8 @@ Ce plugin permet d'obtenir des informations sur le niveau de pollen :
 
 Les niveaux sont numériques et vont de 0 à 5 :
 
-* 0 : inconnu ou pas de pollen
+* -1 : inconnu
+* 0 : pas de pollen
 * 1 : vert pâle
 * 2 : vert foncé
 * 3 : jaune

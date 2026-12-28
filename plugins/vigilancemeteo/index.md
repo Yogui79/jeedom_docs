@@ -14,7 +14,7 @@ Ce plugin permet de créer des équipements météo de plusieurs types :
 
  * [Surf](surf.md) : permet de récupérer la hauteur des vagues, fréquence et direction
 
- * [Pollen](pollen.md) : permet de récupérer un niveau général de pollen ou un niveau pour 19 types différents de pollens, par département
+ * [Pollen](pollen.md) : n'est plus mis à jour, la source a fermé
 
  * [Plages](plage.md) : pour obtenir des informations relatives à la météo des plages
 
@@ -27,6 +27,8 @@ Ce plugin permet de créer des équipements météo de plusieurs types :
 > Est-ce que le plugin s'appuie sur des API tiers ?
 
 Oui, il utilise des sites pour récupérer ses infos.
+
+La vigilance, la pluie, les plages et le surf viennent du service de l'application Météo-France. Cet accès n'est pas officiel et peut changer sans préavis. Pour une vigilance plus fiable, utilisez le [plugin Météo France](../meteofrance/index.md), qui passe par l'API officielle.
 
 ## Changelog
 

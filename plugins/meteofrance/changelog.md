@@ -2,6 +2,20 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 ***
+#### 28/12/2026 beta
+- Marées, bulletins France et données marines : utilisation de webservice.meteofrance.com. Les commandes de marée sont de nouveau mises à jour.
+- Le certificat du serveur est vérifié lors des appels à l'API officielle. Sur un système très ancien, mettre à jour le paquet `ca-certificates` si l'API est refusée.
+
+***
+#### 18/05/2026 beta
+- Vigilances : l'abonnement à l'API Données Publiques Vigilance de Météo France est maintenant obligatoire, le site d'archives n'est plus utilisé.
+- Correction de la récupération du département et du bulletin côtier.
+
+***
+#### 15/04/2026 beta
+- Changement d'adresse pour la pluie dans l'heure et les détails de la localisation.
+
+***
 #### 11/01/2026
 - Correction des templates pour les nouvelles icones en 64 pixels
 
