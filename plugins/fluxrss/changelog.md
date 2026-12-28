@@ -6,6 +6,12 @@ Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'infor
 
 Ajout de l'option 1 item par flux 
 
+## Décembre 2026
+
+- Un `&` ou un `<` dans un titre, un lien ou une description ne rend plus le flux illisible. Les articles déjà enregistrés gardent leur ancienne forme jusqu'à leur remplacement
+- Vider un flux déjà vide ne provoque plus d'erreur
+- Les messages d'erreur s'affichent de nouveau dans l'interface avec Jeedom 4.4 et suivants
+
 ## Juin 2018
 
 Ajout de l'option 50 items par flux 

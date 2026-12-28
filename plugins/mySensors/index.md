@@ -32,7 +32,7 @@ Aussi, vous pourrez avoir deux Jeedom éloignés gérant le même type de noeuds
 
 #### Serial Gateway
 
-Vous pouvez sélectionner une Gateway série par Jeedom installé (maitre ou esclave)
+Vous pouvez sélectionner une Gateway série
 
 #### Network Gateway
 

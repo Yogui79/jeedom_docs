@@ -1,10 +1,12 @@
 #### Présentation
 
-Ce plugin permet d'obtenir des informations sur la météo des plages depuis le site de météo france
+Ce plugin permet d'obtenir des informations sur la météo des plages depuis Météo-France
 
 #### Configuration du type
 
-Il faut choisir un équipement de type geotrav, en seront déduits le nom de la ville et le code postal
+Il faut choisir la localisation à utiliser (Jeedom ou un équipement geotrav)
+
+Les données marines sont celles du point du littoral le plus proche
 
 #### Informations disponibles
 

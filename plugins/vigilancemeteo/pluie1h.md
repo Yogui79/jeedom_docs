@@ -2,13 +2,11 @@
 
 Le plugin permet de récupérer les données de Météo France pour la prévision pluie à 1H.
 
-La couverture de ce service n’est pas disponible sur toute la France en raison des reliefs, voici la carte de couveture Météo France:
-
-http://www.meteofrance.com/previsions-meteo-france/previsions-pluie
+La couverture de ce service n’est pas disponible sur toute la France en raison des reliefs, il est donc possible qu'aucune prévision ne soit disponible pour votre commune.
 
 #### Configuration du type
 
-Il faut renseigner l'équipement de localisation
+Il faut chercher sa commune avec le bouton « Trouver la ville »
 
 #### Informations disponibles
 

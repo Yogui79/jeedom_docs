@@ -34,11 +34,13 @@ Vous pouvez également préciser un emplacement pour stocker les fichiers envoy�
 
 * vidéo : $username.mp4
 
-* photo : $username.png
+* photo : $username.jpg
 
 * document : nom du fichier envoyé
 
 Par la suite, les utilisateurs entrant en communication avec le bot créeront automatiquement une entrée sur l'équipement pour envoyer des messages si l'option est activée.
+
+Un contact doit envoyer un premier message texte pour être déclaré. Les fichiers envoyés par un contact inconnu sont ignorés.
 
 Pareil pour les groupes et le 'ask' marche sur les groupes (il ne marche pas pour le destinataire "Tous")
 
@@ -47,6 +49,14 @@ Pareil pour les groupes et le 'ask' marche sur les groupes (il ne marche pas pou
 Les commandes actions permettent d'envoyer des messages. Il est possible de fournir des options pour les messages (dans la zone option, sous la forme option="valeur")
 
 * tts : la valeur doit être le chemin d'un fichier audio de type ogg encodé avec opus qui sera notifié en message vocal dans Telegram (sinon un texte mais opus-tools doit être installé)
+
+* url : Jeedom va télécharger le fichier fourni en paramètre et l'ajouter à l'envoi Telegram
+
+* snapshot : avec une url de snapshot de camera IP pour envoyer un snapshot
+
+* rtspSnapshot : pour les cameras sans URL de snapshot image, créer une image fixe (nécessite ffmpeg)
+
+* rtspVideo : pour envoyer une courte vidéo de 10s depuis l'url rtsp
 
 * location : la valeur doit être soit une commande geoloc soit "latitude,longitude"
 
